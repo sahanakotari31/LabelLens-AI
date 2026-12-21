@@ -6,7 +6,7 @@ LabelLens AI is an AI-powered consumer product label analysis platform designed 
 
 Using Google's Gemini AI, the application analyzes product label images and provides easy-to-understand insights, helping consumers make more informed purchasing decisions.
 
-🌐 Live Website: https://label-lens-ai-perl.vercel.app
+🌐 Live Website: https://label-lens-ai-pearl.vercel.app
 
 ---
 
