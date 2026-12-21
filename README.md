@@ -165,7 +165,7 @@ AI-generated information should not replace professional medical or nutritional 
 
 👩‍💻 Developed By
 
-Sahana S.
+Sahana
 
 BCA Final-Year Student
 
