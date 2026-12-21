@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+@keyframes chatbotFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.chatbot-float {
+  animation: chatbotFloat 3s ease-in-out infinite;
+}
+/* LabelLens AI - Professional Answer Styling */
+
+.ai-answer {
+  color: #374151;
+  font-size: 15px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.ai-answer h1,
+.ai-answer h2 {
+  color: #6d28d9;
+  font-size: 20px;
+  font-weight: 800;
+  margin-top: 26px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #ede9fe;
+}
+
+.ai-answer h3 {
+  color: #7e22ce;
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.ai-answer p {
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+.ai-answer strong {
+  color: #581c87;
+  font-weight: 800;
+}
+
+.ai-answer ul,
+.ai-answer ol {
+  padding-left: 24px;
+  margin-top: 10px;
+  margin-bottom: 16px;
+}
+
+.ai-answer li {
+  padding-left: 4px;
+  margin-bottom: 9px;
+}
+
+.ai-answer li::marker {
+  color: #9333ea;
+}
+
+.ai-answer blockquote {
+  border-left: 4px solid #a78bfa;
+  background: #f5f3ff;
+  padding: 12px 16px;
+  margin: 16px 0;
+  border-radius: 8px;
+}
+
+.ai-answer code {
+  background: #f3e8ff;
+  color: #7e22ce;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+.ai-answer hr {
+  border-color: #ede9fe;
+  margin: 20px 0;
+}
+
+@media (max-width: 640px) {
+  .ai-answer {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .ai-answer h1,
+  .ai-answer h2 {
+    font-size: 18px;
+  }
+
+  .ai-answer h3 {
+    font-size: 16px;
+  }
+}
